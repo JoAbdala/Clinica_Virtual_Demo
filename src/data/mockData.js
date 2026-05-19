@@ -1,0 +1,143 @@
+export const mockDoctors = [
+  {
+    id: 1,
+    name: 'Dr. Jose Mostacero',
+    specialty: 'Cirugia General',
+    rating: 4.8,
+    experience: '15 anos',
+    available: true,
+    nextSlot: 'Hoy, 15:00 hs',
+    fee: 8500,
+    schedule: 'Lun-Vie: 08:00-14:00 hs',
+    description:
+      'Especialista en cirugia general y laparoscopica. Amplia experiencia en intervenciones de alta complejidad.',
+    phone: '+54 9 11 1111-2222',
+    email: 'jose.mostacero@excelsius.com',
+    license: 'MN-42110',
+    initials: 'JM',
+    color: '#6366f1',
+    password: 'medico123',
+  },
+  {
+    id: 2,
+    name: 'Dra. Paola Duran',
+    specialty: 'Clinica Medica',
+    rating: 4.9,
+    experience: '12 anos',
+    available: true,
+    nextSlot: 'Hoy, 16:30 hs',
+    fee: 7000,
+    schedule: 'Lun-Sab: 09:00-17:00 hs',
+    description:
+      'Medica clinica con enfoque integral del paciente y seguimiento de enfermedades cronicas.',
+    phone: '+54 9 11 2222-3333',
+    email: 'paola.duran@excelsius.com',
+    license: 'MN-39872',
+    initials: 'PD',
+    color: '#ec4899',
+    password: 'medico123',
+  },
+  {
+    id: 3,
+    name: 'Dra. Marcela Patrone',
+    specialty: 'Pediatria',
+    rating: 4.9,
+    experience: '10 anos',
+    available: false,
+    nextSlot: 'Manana, 10:00 hs',
+    fee: 7500,
+    schedule: 'Mar-Sab: 08:00-13:00 hs',
+    description:
+      'Pediatra certificada con experiencia en atencion de recien nacidos, ninos y adolescentes.',
+    phone: '+54 9 11 3333-4444',
+    email: 'marcela.patrone@excelsius.com',
+    license: 'MN-45221',
+    initials: 'MP',
+    color: '#f59e0b',
+    password: 'medico123',
+  },
+  {
+    id: 4,
+    name: 'Dr. Jose Lopez',
+    specialty: 'Traumatologia',
+    rating: 4.7,
+    experience: '18 anos',
+    available: true,
+    nextSlot: 'Hoy, 17:00 hs',
+    fee: 9000,
+    schedule: 'Lun-Vie: 10:00-18:00 hs',
+    description:
+      'Traumatologo ortopedista con experiencia en artroscopia, reemplazos articulares y fracturas complejas.',
+    phone: '+54 9 11 4444-5555',
+    email: 'jose.lopez@excelsius.com',
+    license: 'MN-28765',
+    initials: 'JL',
+    color: '#10b981',
+    password: 'medico123',
+  },
+  {
+    id: 5,
+    name: 'Dra. Paola Navarro',
+    specialty: 'Cardiologia',
+    rating: 4.9,
+    experience: '14 anos',
+    available: true,
+    nextSlot: 'Hoy, 14:00 hs',
+    fee: 9500,
+    schedule: 'Lun-Vie: 08:00-16:00 hs',
+    description:
+      'Cardiologa clinica e intervencionista. Especialista en ecocardiografia, arritmias y cardiopatias estructurales.',
+    phone: '+54 9 11 5555-6666',
+    email: 'doctor@clinica.com',
+    license: 'MN-58432',
+    initials: 'PN',
+    color: '#ef4444',
+    password: 'doctor123',
+  },
+  {
+    id: 6,
+    name: 'Dr. Bruno Veglia',
+    specialty: 'Urologia',
+    rating: 4.8,
+    experience: '11 anos',
+    available: false,
+    nextSlot: 'Mie, 09:00 hs',
+    fee: 8000,
+    schedule: 'Lun, Mie, Vie: 09:00-15:00 hs',
+    description:
+      'Urologo con formacion en endourologia y cirugia robotica. Atiende prostata, rinon y vias urinarias.',
+    phone: '+54 9 11 6666-7777',
+    email: 'bruno.veglia@excelsius.com',
+    license: 'MN-51220',
+    initials: 'BV',
+    color: '#3b82f6',
+    password: 'medico123',
+  },
+];
+
+export const mockUsers = mockDoctors.map((doctor) => ({
+  id: doctor.id,
+  name: doctor.name,
+  email: doctor.email,
+  password: doctor.password,
+  role: 'doctor',
+  specialty: doctor.specialty,
+  phone: doctor.phone,
+  license: doctor.license,
+  rating: doctor.rating,
+}));
+
+export const mockAppointments = [];
+export const mockPrescriptions = [];
+export const mockChats = {};
+export const mockVitalSigns = [];
+export const mockNotifications = [];
+export const mockPatients = [];
+
+export const mockDoctorStats = {
+  todayAppointments: 0,
+  pendingReviews: 0,
+  totalPatients: 0,
+  avgRating: 4.9,
+  weeklyAppointments: [0, 0, 0, 0, 0, 0, 0],
+};

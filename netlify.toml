@@ -1,0 +1,7 @@
+/*
+  Redirect all routes to index.html for SPA routing on Netlify
+*/
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
